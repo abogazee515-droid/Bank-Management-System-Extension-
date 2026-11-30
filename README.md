@@ -30,6 +30,28 @@ Each client record is stored on one line with fields separated by `/##/`:
 
 The included data file contains sample records for demonstration. Do not use real account credentials or personal information in a public repository.
 
+## Related Project
+
+This application builds on the original [Bank Management System](https://github.com/abogazee515-droid/Bank-Management-System) by adding deposit, withdrawal, and total-balance operations.
+
+## Project Structure
+
+```text
+Bank-Management-System-Extension-/
+├── Bank System Extantion.cpp
+├── Bank System Extantion.vcxproj
+├── Bank System Extantion.vcxproj.filters
+├── Bank System Extantion.vcxproj.user
+├── BankClientsData1.txt
+├── .gitignore
+├── README.md
+└── docs/
+    ├── PROGRAM_FLOW.md
+    ├── FUNCTION_REFERENCE.md
+    ├── TRANSACTIONS_AND_PERSISTENCE.md
+    └── CODE_OBSERVATIONS.md
+```
+
 ## Documentation
 
 - [Program Flow](docs/PROGRAM_FLOW.md): menu navigation and the overall execution sequence.
